@@ -106,5 +106,5 @@ def is_phishing(email_text):
 ## Contact
 **Author:** Ephraim Ojinkeya  
 **Email:** onyedikachi.ephraim60@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/ephraim-ojinkeya 
+**LinkedIn:** https://www.linkedin.com/in/ephraim-ojinkeya-136a7a287?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BSy1Q5zvsQTmqsn44xYRk5w%3D%3D 
 **GitHub:** github.com/ojeofafrica 
