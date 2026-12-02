@@ -118,8 +118,7 @@ Each keyword found adds 1 to the score, and a link adds 2. An email is flagged a
 ## Repository Structure
 ```
 ├── Army_cyber_projects.ipynb   # Jupyter notebook with all implementations
-├── README.md                    # Portfolio documentation
-└── requirements.txt             # Python dependencies
+└── README.md                    # Portfolio documentation
 ```
 
 ---
@@ -133,10 +132,6 @@ Each keyword found adds 1 to the score, and a link adds 2. An email is flagged a
 2. Install dependencies:
    ```
    pip install pandas numpy matplotlib
-   ```
-   Or install from the requirements file:
-   ```
-   pip install -r requirements.txt
    ```
 3. Run the notebook:
    ```
